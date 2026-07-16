@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bella-Vista - Authentic Italian Restaurant serving fresh pasta, wood-fired pizzas, and traditional Italian cuisine.">
+    <title>Bella-Vista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+
+                <div class="logo">
+                    <h1>Bella-Vista</h1>
+                    <span class="tagline">Authentic Italian Cuisine</span>
+                </div>
+
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <h2>Welcome to Bella-Vista</h2>
+
+                <p>
+                    Experience the taste of Italy with our authentic dishes
+                    made from fresh ingredients.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+
+                    <a href="#contact" class="btn btn-secondary">
+                        Make Reservation
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="menu">
+
+            <div class="container">
+
+                <h2 class="section-title">Our Menu</h2>
+
+                <p class="section-description">
+                    Discover our carefully crafted dishes made with fresh ingredients.
+                </p>
+
+                <div class="menu-category">
+
+                    <h3>Appetizers</h3>
+
+                    <div class="menu-items">
+
+                        <div class="menu-item">
+
+                            <div class="menu-item-info">
+                                <h4>Bruschetta Italiana</h4>
+
+                                <p>
+                                    Grilled bread topped with fresh tomatoes,
+                                    basil, garlic and olive oil.
+                                </p>
+                            </div>
+
+                            <span class="price">$12.99</span>
+
+                        </div>
+
+                        <div class="menu-item">
+
+                            <div class="menu-item-info">
+                                <h4>Garlic Bread</h4>
+
+                                <p>
+                                    Freshly baked bread with garlic butter
+                                    and herbs.
+                                </p>
+                            </div>
+
+                            <span class="price">$8.99</span>
+
+                        </div>
+
+                        <div class="menu-item">
+
+                            <div class="menu-item-info">
+                                <h4>Caprese Salad</h4>
+
+                                <p>
+                                    Fresh mozzarella, tomatoes,
+                                    basil and balsamic glaze.
+                                </p>
+                            </div>
+
+                            <span class="price">$10.99</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id='about' class="about">
+            <div class="container">
+
+                <h2 class="section-title">About Bella-Vista</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Our Story</h3>
+                        <p>Founded in 2001, Bella-Vista has been serving delicious Italian cuisine with a focus on fresh, high-quality ingredients and traditional recipes make them unique to the region for over two decades religion comes to play in our commitment to providing an authentic dining experience.</p>
+                        <p>Every dish is prepared with passion and attention to detail, ensuring a memorable dining experience for our guests.</p>
+                    </div>
+                    <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1778940517363-ddf1e954cfc8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Bella-Vista Restaurant">
+                    
+                </div>
+                </div>
+        </section>
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <div class="contact-item">
+                            <strong>Address:</strong>
+                            <p>123 Bella-Vista Street, Foodie City, Italy</p>
+                        </div>
+                            <div class="contact-item">
+                            <strong>Phone:</strong>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                            <div class="contact-item">
+                            <strong>Email:</strong>
+                            <p>info@bellavista.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3>Make a Reservation</h3>
+                        <form id="reservationForm">
+    <div class="form-group">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+
+    <div class="form-group">
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" required>
+    </div>
+
+    <div class="form-group">
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" required>
+    </div>
+
+    <div class="form-group">
+        <label for="time">Select Time:</label>
+        <select id="time" name="time" required>
+            <option value="">Select a time</option>
+            <option value="18:00">6:00 PM</option>
+            <option value="19:00">7:00 PM</option>
+            <option value="20:00">8:00 PM</option>
+            <option value="21:00">9:00 PM</option>
+            <optgroup label="Late Night">
+                <option value="22:00">10:00 PM</option>
+                <option value="23:00">11:00 PM</option>
+            </optgroup>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="guests">Number of Guests:</label>
+        <select id="guests" name="guests" required>
+            <option value="">Select number of guests</option>
+            <option value="1">1 Guest</option>
+            <option value="2">2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5">5+ Guests</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="requests">Special Requests:</label>
+        <textarea id="requests" name="requests" rows="4" placeholder="Any special requests or dietary restrictions......."></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit Reservation</button>
+</form>
+                    </div>
+                </div>
+            </div>
+            </section>
+    </main>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Bella-Vista</h3>
+                <p>Authentic italian cusine in the heart of the city.Experience the taste of italy with every bite.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Opening Hours</h4>
+                <p>Monday - Friday: 11:00 AM - 10:00 PM</p>
+                <p>Saturday - Sunday: 10:00 AM - 11:00 PM</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <ul class="social-links">
+                    <li><a href="#"><img src="https://img.icons8.com/ios-filled/50/000000/facebook-new.png" alt="Facebook"></a></li>
+                    <li><a href="#"><img src="https://img.icons8.com/ios-filled/50/000000/twitter.png" alt="Twitter"></a></li>
+                    <li><a href="#"><img src="https://img.icons8.com/ios-filled/50/000000/instagram-new.png" alt="Instagram"></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+        <p>&copy; 2001 Bella vista Restaurant.All right reserved.</p>
+        </div>
+    </div>
+</footer>
+    <script>
+document.getElementById("reservationForm").addEventListener("submit", function(event) {
+    event.preventDefault(); // Form ko reload hone se rokta hai
+
+    alert("🎉 Your reservation is completed!");
+
+    this.reset(); // Form ko empty kar deta hai
+});
+</script>
+</body>
+</html>
